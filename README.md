@@ -25,4 +25,3 @@ The dataset contains multiple tables including:
 - Repeat offenders contributed significantly to total crime cases
 
 ## Author
-Deborah Ebenezer
